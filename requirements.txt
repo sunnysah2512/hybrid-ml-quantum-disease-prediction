@@ -1,0 +1,8 @@
+pandas>=2.2
+numpy>=2.0
+scikit-learn>=1.6
+xgboost>=3.0
+shap>=0.50
+streamlit>=1.61
+pennylane>=0.45.1
+joblib>=1.4
